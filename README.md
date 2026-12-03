@@ -9,7 +9,7 @@ Creator-spezifische Quellen bleiben von allgemeinen redaktionellen Referenzen ge
 | Ordner / Datei | Inhalt |
 |---|---|
 | [spyzer/](spyzer/) | Eigener Quellenbereich zu Spyzer |
-| [spyzer/expert/](spyzer/expert/) | Detailliertes Spyzer-Expertenarchiv: Methodenprofil, Marktanalyse, Discovery, Due Diligence, Entries, Exits, Psychologie, Tools und Trade-Ablauf |
+| [spyzer/expert/](spyzer/expert/) | Detailliertes Expertenarchiv: Methodenprofil, Marktanalyse, Discovery, Due Diligence, Entries, Exits, Psychologie, Tools und Trade-Ablauf |
 | [spyzer/course/](spyzer/course/) | 14 Kapitel des kostenlosen Hauptkurses |
 | [spyzer/videos/](spyzer/videos/) | 13 YouTube-Shorts, sechs TikTok-Analysen und weitere Videoquellen |
 | [spyzer/transcripts/](spyzer/transcripts/) | Caption-/Transkriptstatus und Dokumentationsstandard |
