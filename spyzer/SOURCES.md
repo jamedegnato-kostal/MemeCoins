@@ -1,55 +1,59 @@
-# Quellenverzeichnis und Erfassungsstatus
+# Spyzer – Quellenverzeichnis und Erfassungsstatus
 
-**Abrufdatum der Recherche:** 2. Dezember 2026. Die Website zeigte bei der Recherche als letzten Guide-Update-Hinweis den 10. November 2026.
+**Letzte erneute Prüfung:** 3. Dezember 2026.
 
-## Primärquellen
+## Kernquellen
 
-| Quelle | Link | Status | Verwendung |
-|---|---|---|---|
-| Spyzer-Website | https://spyzercrypto.com/ | Öffentlich abrufbar | Zentrale Link-Sammlung und offizielle Verweise |
-| Kostenloser Videokurs | https://spyzercrypto.com/how-to-trade-memecoins | Öffentlich abrufbar | Kursbeschreibung, Kapitel, Zeitmarken und eingebettete Kapiteltexte |
-| YouTube-Kurs (vollständig) | https://youtu.be/8cmwK4Yz0bc | Link öffentlich gelistet; direkter Abruf der Videoseite eingeschränkt | Originalvideo mit 14 Kapitelmarken |
-| YouTube-Kanal | https://www.youtube.com/@Spyzer_crypto | Kanal-Link von der Website; keine vollständige Video-Inventarisierung | Offizieller Kanalverweis |
-| Fomo-Interview (ergänzend) | https://www.youtube.com/watch?v=MZVPulC1Zhs | Öffentliches Video mit Kapitelmarken; Interview-Kanal ist Fomo | Ergänzende Themen und Zeitmarken; nicht Teil des 14-Kapitel-Kurses |
-| Kurzer Token-Watch-Clip (Zuordnung offen) | https://www.youtube.com/watch?v=LhWuGCWEA1g | Öffentlicher Eintrag mit Creator-Label „Spyzer“; Kanalzuordnung nicht abschließend bestätigt | Als unbestätigtes Fundstück katalogisiert, nicht als Kernquelle verwendet |
-| TikTok-Profil | https://www.tiktok.com/@spyzercrypto | Automatisierter Seitenzugriff blockiert | Profil-Link dokumentiert; Videos nicht vollständig geprüft |
-| X-Profil | https://x.com/spyzer | Öffentliche Seite nicht vollständig abrufbar | Profil-Link dokumentiert; Posts nicht vollständig geprüft |
-| Medium-Guide | https://medium.com/@spyzercrypto/a-complete-meme-coin-guide-8d1c6ffac7c0 | Öffentlich abrufbar | Kursüberblick und Kapitel-Beschreibungen |
-| PDF-Guide (Google Drive) | https://drive.google.com/file/d/1TZeaabDRs5vKnCyLWA3cF7rlZpRF365B/view?usp=sharing | Drive-Seite lud nur eine Anmeldeseite | Vorhandensein und URL dokumentiert, PDF-Inhalt nicht geprüft |
-
-## Zusätzliche Ressourcen, auf die der Kurs verweist
-
-| Ressource | Link | Status |
+| Quelle | URL | Stand der Prüfung |
 |---|---|---|
-| Trade-Journal-Vorlage | https://drive.google.com/drive/folders/1LKGT3a6PnfBHKTtMUHwfgLHaXRVRL6SB | Link öffentlich gelistet; Ordnerinhalt nicht ausgewertet |
-| Crypto People to Follow on X | https://docs.google.com/document/d/e/2PACX-1vTE9FE0leq_MzUqXEQ-UVtVNV5lmGz557bqoEy2u3O8RPSOnQEY_ODfsrqkIiZP2CrH8Xk7Or1PYLUU/pub | Dokumentzugriff in der Recherche fehlgeschlagen |
-| Tools & Official Links | https://docs.google.com/document/d/e/2PACX-1vRPOGmNQzFVJtzpT5VZXlQz6CJcBehwe_MbpWIOh7eg1D8Vfj3h-tPmurROCT6jWGDZsXMQnhsZPqgq/pub | Dokumentzugriff in der Recherche fehlgeschlagen |
-| Sources and Further Learning | https://docs.google.com/document/d/e/2PACX-1vTwRFpufyP8ZQz43XG9hDNHlNSxAvv_wKlOfFbfYxXM1oJRjHiU14rMkV5VSfhEowX7KFwZxZKuTzZj/pub | Dokumentzugriff in der Recherche fehlgeschlagen |
-| Written guide (chinesische Version) | Link über den Medium-Guide | Vorhandensein vermerkt; nicht ausgewertet |
-| Kostenloser Discord | https://discord.com/invite/mFdMsszHjp | Einladungsseite erreichbar, Inhalte benötigen JavaScript/Beitritt; Community nicht ausgewertet |
-| Fomo / Spyzer-Referral und Live-Trades | https://fomo.family/r/spyzer10 | Referral-Link vorhanden; Website weist auf Affiliate-Vergütung hin; Trade-Ansichten nicht vollständig ausgewertet |
-| „Hold to watch my trades“ Website-Funktion | https://spyzercrypto.com/ | Website beschreibt eine Press-and-hold-Bedienung; Ziel-URL und Inhalte waren nicht als normaler öffentlicher Link auslesbar |
+| Spyzer-Website | https://spyzercrypto.com/ | Link-Hub; automatisierter Seitenzugriff war nicht durchgehend möglich |
+| Kostenloser 14-Kapitel-Kurs | https://spyzercrypto.com/how-to-trade-memecoins | Kursstruktur und Kapitelüberschriften über den öffentlichen Medium-Beitrag gegengeprüft |
+| Hauptvideo | https://youtu.be/8cmwK4Yz0bc | 3:35 h / 14 Kapitel laut Creator; Videoseite und Untertitel hier nicht lesbar abrufbar |
+| YouTube-Kanal | https://www.youtube.com/@Spyzer_crypto | Kanal-Link; vollständiger Video-Bestand nicht zuverlässig inventarisiert |
+| TikTok-Profil | https://www.tiktok.com/@spyzercrypto | Profil-Link bekannt; automatisierter Abruf nicht möglich |
+| X-Profil | https://x.com/spyzer | Einzelne öffentliche Posts über indexierte Spiegel-/Suchseiten gefunden; vollständiger Medienbestand nicht geprüft |
+| Medium-Kursübersicht | https://medium.com/@spyzercrypto/a-complete-meme-coin-guide-8d1c6ffac7c0 | Öffentlich lesbar; enthält 14 Kapitelthemen und Zeitmarken, aber kein Volltranskript |
+| Schriftlicher PDF-Guide | https://drive.google.com/file/d/1TZeaabDR5vKnCyLWA3cF7rlZpRF365B/view?usp=sharing | Drive-Seite zeigte nur Lade-/Anmeldeseite; PDF-Inhalt nicht abrufbar |
+| Reddit-Selbstdarstellung des Creators | https://www.reddit.com/user/Ok-Tax222/comments/1xrsym6/im_spyzer_7_years_in_crypto_and_i_made_a_free_35/ | Öffentlich lesbare Kontextangaben und Warnhinweise; keine Videoabschrift |
 
-## Was tatsächlich ausgewertet wurde
+## Auffindbare ergänzende Videos
 
-Die Website beschreibt einen kostenlosen Kurs mit 14 Kapiteln und insgesamt 3 Stunden 35 Minuten Laufzeit. Für jedes Kapitel ist eine eigene Inhaltsseite vorhanden. Die Kapitelübersicht und die Kapitelzusammenfassungen wurden mit dem öffentlichen Medium-Beitrag abgeglichen. Der erste Kapiteltext war inklusive eines längeren Transkriptabschnitts zugänglich; die anderen Kapitel waren teilweise nur mit Titel und Übersichtstext zugänglich. Die Zusammenfassungen in diesem Repository bleiben deshalb auf dem Niveau der öffentlich sichtbaren Kapitelbeschreibungen und der nachvollziehbar verfügbaren Inhalte.
+| Video | URL | Status |
+|---|---|---|
+| In the Trenches by Fomo – Interview mit Spyzer | https://www.youtube.com/watch?v=MZVPulC1Zhs | Öffentliches Video; Kapitel-/Themenliste auffindbar, vollständiger Wortlaut nicht abrufbar |
+| Memecoin to buy – kurzer Token-Watch-Clip | https://www.youtube.com/watch?v=LhWuGCWEA1g | YouTube-Suchergebnis nennt Spyzer als Uploader und enthält eine kurze Beschreibung; keine vollständige Abschrift |
+| Hauptkurs: How to Trade Memecoins | https://youtu.be/8cmwK4Yz0bc | 14 Kapitel; vollständige Untertitel nicht abrufbar |
 
-## Wichtige Einschränkungen
+## Weitere verlinkte Ressourcen
 
-- **TikTok:** `tiktok.com/@spyzercrypto` war für den automatisierten Abruf durch Robots-/Zugriffsbeschränkungen gesperrt. Es wurden keine fremden Downloader oder Login-Umgehungen eingesetzt.
-- **YouTube:** Die offizielle Kurs-URL ist bekannt. Zusätzlich wurde ein Fomo-Interview gefunden und katalogisiert. Ein kurzer Token-Watch-Clip mit Uploader-Label „Spyzer“ wurde als nicht abschließend zugeordneter Fund aufgenommen. Eine vollständige Liste aller weiteren Kanalvideos konnte weiterhin nicht zuverlässig inventarisiert werden.
-- **X:** Posts und Threads sind nicht vollständig indexiert bzw. abrufbar. Die Website beschreibt X als Ort für Trade-Breakdowns, aber einzelne Posts wurden nicht als vollständiger Bestand erfasst.
-- **Discord:** Community-Nachrichten und coin checks sind nicht Teil der öffentlichen Website. Geschlossene Inhalte wurden nicht abgerufen.
-- **Google Drive:** Der Trade-Journal-Ordner und Google Docs sind verlinkt, aber ihre Inhalte waren zum Recherchezeitpunkt nicht zuverlässig lesbar.
+| Ressource | URL | Status |
+|---|---|---|
+| Kostenloser Discord | https://discord.com/invite/mFdMsszHjp | Beitritt/JavaScript erforderlich; private Inhalte nicht abgerufen |
+| Fomo-Referral | https://fomo.family/r/spyzer10 | Referral-Link; Creator weist auf mögliche Referral-Vergütung hin |
+| Trade-Journal-Ordner | https://drive.google.com/drive/folders/1LKGT3a6PnfBHKTtMUHwfgLHaXRVRL6SB | Link vorhanden; Ordnerinhalte nicht eingesehen |
+| Crypto People to Follow on X | https://docs.google.com/document/d/e/2PACX-1vTE9FE0leq_MzUqXEQ-UVtVNV5lmGz557bqoEy2u3O8RPSOnQEY_ODfsrqkIiZP2CrH8Xk7Or1PYLUU/pub | Dokumentzugriff fehlgeschlagen |
+| Tools & Official Links | https://docs.google.com/document/d/e/2PACX-1vRPOGmNQzFVJtzpT5VZXlQz6CJcBehwe_MbpWIOh7eg1D8Vfj3h-tPmurROCT6jWGDZsXMQnhsZPqgq/pub | Dokumentzugriff fehlgeschlagen |
+| Sources and Further Learning | https://docs.google.com/document/d/e/2PACX-1vTwRFpufyP8ZQz43XG9hDNHlNSxAvv_wKlOfFbfYxXM1oJRjHiU14rMkV5VSfhEowX7KFwZxZKuTzZj/pub | Dokumentzugriff fehlgeschlagen |
+| Chinesische PDF-Version | Link über den Medium-Beitrag | Vorhandensein dokumentiert, Inhalt nicht geprüft |
 
-## Quellenpflege
+## Was die bisherigen Markdown-Kapitel tatsächlich abdecken
 
-Bei späteren Ergänzungen sollte für jedes Video/Posting Folgendes erfasst werden:
+Die 14 Dateien in `course/chapters/` bilden die Themenüberschriften und öffentlich sichtbaren Kurzbeschreibungen ab. Sie sind hilfreiche Inhaltsindizes, aber **keine vollständige Extraktion des gesprochenen Videotexts**. Es wurden keine unzugänglichen Audio-Passagen aus Vermutungen ergänzt.
 
-- Original-URL und Plattform
-- Titel, Veröffentlichungsdatum und Abrufdatum
-- Zeitmarken bzw. relevante Abschnitte
-- Eigene Zusammenfassung in neutraler Sprache
-- Neue Behauptungen, Daten und erwähnte Tools
-- Affiliate-/Sponsor-Hinweise
-- Offene Fragen und unabhängig zu prüfende Aussagen
+Der Medium-Beitrag bestätigt die Reihenfolge und die Themen aller 14 Kapitel: Motivation/Erwartungsmanagement, Werkzeug-Setup, Blockchain und Liquidität, Aufmerksamkeits-/Narrativ-getriebener Tokenwert, Discovery und Edge, Influencer/KOL, Trading-Plattform, Chartlesen, Marktregime/Risiko, Trade-Planung, Psychologie, Geld/Steuern, Wallet-Sicherheit und ein vollständiger Ablauf. Diese Inhaltsübersicht ersetzt nicht das Video.
+
+## Zugriffsbeschränkungen
+
+- **YouTube:** Die Kurs- und Interview-URLs sind öffentlich bekannt. Die Web-Abrufumgebung lieferte für die Videoseiten jedoch keine abspielbaren Inhalte und keine lesbaren Untertitel. Damit ist eine verlässliche vollständige Transkription hier nicht möglich.
+- **TikTok:** Das Profil ließ sich nicht zuverlässig automatisiert öffnen.
+- **X:** Es sind indexierte öffentliche Posts und Teaser auffindbar, aber kein vollständiger Export der Video-Medien bzw. aller Untertitel.
+- **Discord:** Keine geschlossenen Gruppeninhalte abgerufen.
+- **Google Drive:** Der PDF-Guide und weitere verlinkte Dateien konnten nicht inhaltlich geöffnet werden.
+
+## Wie vollständige Textmitschnitte ergänzt werden
+
+Benötigt wird je Video entweder:
+1. eine Untertiteldatei (`.srt`, `.vtt` oder `.txt`), oder
+2. die Videodatei bzw. eine Audioaufnahme, die hier hochgeladen werden kann.
+
+Die Mitschrift sollte dann in Kapitel mit Zeitmarken aufgeteilt werden. Neben der wörtlichen Erkennung werden die Fachinhalte in eigenen Worten strukturiert, damit Suchbegriffe, Definitionen, Beispiele und Arbeitsabläufe im Repository gut auffindbar sind. Nicht verständliche Stellen werden als unklar markiert und nicht geraten.
