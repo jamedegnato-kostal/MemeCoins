@@ -1,46 +1,43 @@
 # Video-Transkriptarchiv – Spyzer
 
-## Zweck
+## Ziel
 
-Dieser Ordner ist für die tatsächlichen Textmitschnitte der Videos vorgesehen. Ziel ist eine inhaltlich vollständige, zeitcodierte und durchsuchbare Mitschrift: gesprochene Erklärungen, Fachbegriffe, Zahlen, Beispiele, Strategien, genannte Tools, Warnungen und Schrittfolgen.
+Dieser Ordner dokumentiert den gesprochenen Inhalt der Videos möglichst vollständig und durchsuchbar. Pro Video werden Zeitmarken, Fachbegriffe, Erklärungen, Zahlen, Beispiele, Tools, Arbeitsschritte, Strategien, Risiken und offene Punkte erfasst.
+
+## Verifizierter Untertitel-Hinweis
+
+Spyzer veröffentlichte am **10. November 2026** den Hinweis, dass für den 3,5-Stunden-Hauptkurs manuell übersetzte YouTube-Untertitel in mehreren Sprachen verfügbar sind, ausdrücklich auch **Deutsch**. Genannt wurden Französisch, Deutsch, brasilianisches Portugiesisch, Spanisch, Italienisch, Indonesisch, Koreanisch und Japanisch.
+
+- Hauptvideo: https://youtu.be/8cmwK4Yz0bc
+- Öffentlicher Profil-/Post-Fund, der den Caption-Hinweis wiedergibt: https://www.xitter.cf/spyzer
 
 ## Aktueller Status
 
-**Noch keine vollständigen Video-Transkripte vorhanden.** Die öffentlichen Webquellen liefern die Kursübersicht und Themenbeschreibungen, aber in der aktuellen Abrufumgebung weder abspielbares YouTube-Audio noch die vollständigen Untertitel. Der verlinkte PDF-Guide ließ sich über die öffentliche Drive-Seite nicht auslesen.
+Die Kapiteldateien in `../course/chapters/` sind bisher Zusammenfassungen aus der öffentlich lesbaren Kursübersicht und den Kapitelbeschreibungen. Der eigentliche Untertitel-Stream konnte in der Web-Abrufumgebung nicht direkt geladen werden. Es wird deshalb noch keine vollständige Video-Mitschrift behauptet.
 
-Die bisherigen Dateien in `../course/chapters/` sind deshalb Kapitelzusammenfassungen und dürfen nicht als Volltranskripte bezeichnet werden.
+Ein Transkriptionsdienst, der öffentliche YouTube-Links annimmt, ist als nächster Abrufweg identifiziert. Nach Freigabe/Verbindung kann der Hauptkurs anhand des deutschen oder englischen Caption-Tracks verarbeitet werden. Für Videos ohne Untertitel ist alternativ eine Sprach-zu-Text-Transkription aus einer bereitgestellten Video-/Audiodatei erforderlich.
 
-## Benötigte Quelldateien
+## Quellen und Dateien
 
-Für jedes Video reicht eine der folgenden Dateien:
+| Video | URL | Geplanter Zielpfad | Status |
+|---|---|---|---|
+| Hauptkurs (14 Kapitel) | https://youtu.be/8cmwK4Yz0bc | `main-course/` | Untertitelverfügbarkeit durch Creator bestätigt; Volltext noch nicht extrahiert |
+| Fomo-Interview | https://www.youtube.com/watch?v=MZVPulC1Zhs | `interviews/` | Zeitmarken bekannt; Volltext noch nicht extrahiert |
+| Token-Watch-Clip | https://www.youtube.com/watch?v=LhWuGCWEA1g | `shorts/` | Nur öffentliches Such-Snippet bekannt; Volltext noch nicht extrahiert |
 
-- Untertitel: `.srt`, `.vtt` oder `.txt`
-- Video- oder Audiodatei, die hier als Datei bereitgestellt werden kann
+## Inhaltliche Dokumentation
 
-Für YouTube können Untertitel über die Funktion **Transkript anzeigen** des Videos kopiert/exportiert werden, sofern der Creator Untertitel bereitstellt. Bei TikTok kann das Video direkt hochgeladen werden; falls die Plattform keinen Download anbietet, kann ein eigener Bildschirmmitschnitt der Wiedergabe bereitgestellt werden, sofern dies rechtlich zulässig ist.
-
-## Geplante Ablage
-
-| Quelldatei | Zieldatei |
-|---|---|
-| Hauptkurs `8cmwK4Yz0bc` | `main-course/00-full-course-notes.md` plus Kapiteldateien |
-| Fomo-Interview `MZVPulC1Zhs` | `interviews/fomo-interview.md` |
-| Token-Watch-Clip `LhWuGCWEA1g` | `shorts/token-watch-2026-07-30.md` |
-| weitere TikTok-/YouTube-Videos | je eine Datei mit Plattform, Video-ID, Datum und Titel |
-
-## Format der späteren Mitschriften
+Für die Wissensdatenbank werden keine langen wortgetreuen Transkripte fremder Videos reproduziert. Stattdessen werden vollständige, eigenständig formulierte Inhaltsnotizen mit Zeitmarken erstellt. Diese sollen die Aussagen inhaltlich abdecken, aber klar zwischen Creator-Aussagen, redaktioneller Einordnung und unabhängig verifizierten Tatsachen unterscheiden.
 
 Jede Mitschrift enthält:
 
-1. Originaltitel, URL, Kanal, Datum und Laufzeit.
-2. Zeitmarken und Kapitelstruktur.
-3. Vollständige inhaltliche Abdeckung in eigenständig formulierten Notizen.
-4. Fachbegriffe und kurze Definitionen.
-5. Zahlen, Kennzahlen und Beispiele mit Kontext.
-6. Genannte Tools, Websites, Einstellungen und Workflows.
+1. Titel, URL, Kanal, Datum und Laufzeit.
+2. Zeitmarken und Themenabschnitte.
+3. Detaillierte Inhaltsnotizen zu allen behandelten Punkten.
+4. Fachbegriffe und Definitionen.
+5. Zahlen und Beispiele mit Kontext.
+6. Genannte Tools, Plattformen und Einstellungen.
 7. Strategien, Entscheidungskriterien und Schrittfolgen.
 8. Warnungen, Fehlerbilder, Gegenbeispiele und Risiken.
-9. Unklare oder akustisch nicht verständliche Stellen als offene Punkte.
-10. Trennung zwischen Creator-Aussage, eigener Einordnung und extern verifizierter Information.
-
-Lange wortgetreue Transkripte fremder Videos werden nicht ohne entsprechende Rechte veröffentlicht. Die Wissensmitschrift soll den Inhalt eigenständig und präzise dokumentieren, ohne das Originalskript zu ersetzen.
+9. Unklare Stellen und offene Fragen.
+10. Quellen und Hinweise auf mögliche Interessenkonflikte.
