@@ -1,22 +1,23 @@
 # Spyzer – Quellenarchiv
 
-Dieser Ordner bündelt ausschließlich Inhalte und Quellen, die Spyzer bzw. dem Spyzer-Auftritt zugeordnet sind. Dadurch bleiben seine Aussagen, Kurszusammenfassungen und ergänzenden Videos klar von der allgemeinen Wissensbasis in `MemeCoins/` getrennt.
+Dieser Ordner bündelt Inhalte und Quellen, die Spyzer bzw. seinem Creator-Auftritt zugeordnet sind. Creator-Aussagen und allgemeine Referenzinformationen werden getrennt geführt.
 
 ## Ordnerstruktur
 
 | Pfad | Inhalt |
 |---|---|
-| [`course/chapters/`](course/chapters/) | Zusammenfassungen der 14 Kapitel des kostenlosen Videokurses *How to Trade Memecoins* |
-| [`videos/`](videos/) | Ergänzende Videos außerhalb des 14-Kapitel-Kurses; Zuordnungsstatus ist je Eintrag dokumentiert |
-| [`SOURCES.md`](SOURCES.md) | Quellenverzeichnis, Links, Recherche- und Zugriffsstatus sowie Grenzen der bisherigen Erfassung |
+| [`course/chapters/`](course/chapters/) | 14 redaktionelle Kapitelzusammenfassungen zum kostenlosen Kurs |
+| [`videos/`](videos/) | Ergänzende öffentlich auffindbare Videos |
+| [`transcripts/`](transcripts/) | Transkriptstatus und Vorbereitung der eigentlichen Video-Mitschriften |
+| [`SOURCES.md`](SOURCES.md) | Quellen, URLs und Zugriffsbeschränkungen |
 
-## Offizieller Kurs
+## Hauptkurs
 
-- **Kursseite:** https://spyzercrypto.com/how-to-trade-memecoins
-- **Vollständiges Kursvideo:** https://youtu.be/8cmwK4Yz0bc
-- **Angegebener Umfang:** 14 Kapitel, rund 3 Stunden 35 Minuten
+- Kursseite: https://spyzercrypto.com/how-to-trade-memecoins
+- YouTube: https://youtu.be/8cmwK4Yz0bc
+- Umfang laut Creator: 14 Kapitel, rund 3 Stunden 35 Minuten
 
-| # | Kapitel | Start im Video |
+| # | Kapitel | Start |
 |---:|---|---:|
 | 01 | Why This Guide Exists | 00:30 |
 | 02 | Set Up Your Crypto Toolkit | 09:11 |
@@ -33,20 +34,12 @@ Dieser Ordner bündelt ausschließlich Inhalte und Quellen, die Spyzer bzw. dem 
 | 13 | Protecting Your Wallet and Avoiding Scams | 03:00:23 |
 | 14 | Putting It All Together | 03:23:16 |
 
-## Einordnung und Grenzen
+## Stand der Auswertung
 
-Die Kapiteldateien sind eigene Zusammenfassungen auf Grundlage der öffentlich sichtbaren Kurs- und Kapitelbeschreibungen sowie der zum Recherchezeitpunkt zugänglichen Textabschnitte. Sie sind **keine vollständigen Transkripte**. Wo Detailangaben aus den verfügbaren Quellen nicht hervorgehen, wird dies ausdrücklich vermerkt.
+Die Dateien in `course/chapters/` sind Themen- und Kapitelzusammenfassungen aus den öffentlich gelisteten Kursbeschreibungen. Sie bilden **nicht** den vollständigen gesprochenen Inhalt ab. YouTube stellte bei der Recherche keine lesbare Videowiedergabe bzw. kein zugängliches Transkript bereit; die verlinkte PDF-Fassung ließ sich über den öffentlichen Drive-Link ebenfalls nicht auslesen.
 
-TikTok-, X-, Discord- und weitere externe Inhalte konnten nicht lückenlos abgerufen werden. Ein Link in diesem Verzeichnis bedeutet daher nicht automatisch, dass das verlinkte Material bereits vollständig analysiert wurde. Der jeweilige Status steht in [`SOURCES.md`](SOURCES.md).
+Die vollständigen fachlichen Mitschriften werden erst ergänzt, sobald Video-/Audio-Dateien oder Untertitel verfügbar sind. Der Status je Quelle steht in [`transcripts/README.md`](transcripts/README.md) und [`SOURCES.md`](SOURCES.md).
 
-## Umgang mit Aussagen und Risiken
+## Rechte und Einordnung
 
-1. Creator-Selbstaussagen, redaktionelle Zusammenfassungen und unabhängig verifizierte Fakten getrennt halten.
-2. Persönliche Trading-Erfolge nicht als typische oder reproduzierbare Ergebnisse darstellen.
-3. Affiliate-, Referral- oder Sponsor-Beziehungen berücksichtigen.
-4. Keine Kauf- oder Verkaufsempfehlungen aus Videoaussagen ableiten.
-5. Für aktuelle Markt-, Plattform- oder Sicherheitsinformationen zusätzliche aktuelle Quellen prüfen.
-
-## Rechte und Zuordnung
-
-Spyzer und die in `SOURCES.md` aufgeführten Plattformen behalten die Rechte an ihren jeweiligen Inhalten und Kennzeichen. Dieser Ordner ist ein unabhängiges Recherchearchiv und steht in keiner offiziellen Verbindung zu Spyzer. Er enthält eigene Zusammenfassungen, Links und Quellenhinweise, keine kopierten vollständigen Transkripte oder Kursmaterialien.
+Dieses Repository ist ein unabhängiges Recherchearchiv, keine offizielle Spyzer-Veröffentlichung und keine Anlageberatung. Creator-Selbstaussagen, redaktionelle Einordnungen und unabhängig geprüfte Informationen müssen getrennt bleiben. Keine fremden vollständigen Transkripte ohne die erforderlichen Rechte veröffentlichen.
