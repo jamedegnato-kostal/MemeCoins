@@ -1,43 +1,40 @@
 # Video-Transkriptarchiv – Spyzer
 
-## Ziel
+## Ergebnis des Caption-/Transkriptionswegs
 
-Dieser Ordner dokumentiert den gesprochenen Inhalt der Videos möglichst vollständig und durchsuchbar. Pro Video werden Zeitmarken, Fachbegriffe, Erklärungen, Zahlen, Beispiele, Tools, Arbeitsschritte, Strategien, Risiken und offene Punkte erfasst.
+Am 3. Dezember 2026 wurde vidIQ erfolgreich verbunden und für öffentliche YouTube- und TikTok-Quellen eingesetzt.
 
-## Verifizierter Untertitel-Hinweis
+| Quelle | Abfrage | Ergebnis |
+|---|---|---|
+| Hauptkurs: How to Trade Memecoins in 2026 | YouTube-Caption-Track | Transkript erfolgreich abgerufen; Englisch; Laufzeit 3:35:21 |
+| YouTube-Shorts | Caption-Track | 13 neueste Shorts aus dem sichtbaren Feed erfolgreich abgerufen |
+| TikTok-Profil | Short-form-Analyse | Sechs neueste Videos szenenweise ausgewertet; gesprochene Aussagen und Einblendungen erfasst |
+| FOMO-Interview | Noch nicht verarbeitet | Offen |
+| Token-Watch-Clip | Noch nicht verarbeitet | Offen |
 
-Spyzer veröffentlichte am **10. November 2026** den Hinweis, dass für den 3,5-Stunden-Hauptkurs manuell übersetzte YouTube-Untertitel in mehreren Sprachen verfügbar sind, ausdrücklich auch **Deutsch**. Genannt wurden Französisch, Deutsch, brasilianisches Portugiesisch, Spanisch, Italienisch, Indonesisch, Koreanisch und Japanisch.
+Die neue Inhaltsdokumentation liegt in:
+- [Hauptkurs – transkriptgestützte Inhaltsnotiz](../course/VIDEO-BASED-EXTRACTION.md)
+- [YouTube-Shorts – 13 Videos](../videos/YOUTUBE-SHORTS-NOV-DEC-2026.md)
+- [TikTok – sechs Videos](../videos/TIKTOK-NOV-2026.md)
 
-- Hauptvideo: https://youtu.be/8cmwK4Yz0bc
-- Öffentlicher Profil-/Post-Fund, der den Caption-Hinweis wiedergibt: https://www.xitter.cf/spyzer
+## Was „Transkript“ hier bedeutet
 
-## Aktueller Status
+Die Caption-Spuren wurden technisch abgerufen und zur Inhaltserfassung verwendet. Im Repository werden jedoch **keine vollständigen wortgetreuen Untertitel fremder Videos gespiegelt**. Stattdessen werden die Aussagen in eigenständige, durch Zeitmarken auffindbare Wissensnotizen übertragen. Wichtige Behauptungen werden als Creator-Aussagen markiert, wenn sie nicht unabhängig verifiziert wurden.
 
-Die Kapiteldateien in `../course/chapters/` sind bisher Zusammenfassungen aus der öffentlich lesbaren Kursübersicht und den Kapitelbeschreibungen. Der eigentliche Untertitel-Stream konnte in der Web-Abrufumgebung nicht direkt geladen werden. Es wird deshalb noch keine vollständige Video-Mitschrift behauptet.
+## Noch offene Quellen
 
-Ein Transkriptionsdienst, der öffentliche YouTube-Links annimmt, ist als nächster Abrufweg identifiziert. Nach Freigabe/Verbindung kann der Hauptkurs anhand des deutschen oder englischen Caption-Tracks verarbeitet werden. Für Videos ohne Untertitel ist alternativ eine Sprach-zu-Text-Transkription aus einer bereitgestellten Video-/Audiodatei erforderlich.
+- Fünf ältere Shorts aus dem aktuellen YouTube-Feed: Unite, Bull Vs Bear market, GTA6 Attention, Round tripping und Scarcity Mindset.
+- Ältere TikTok-Videos vor der jüngsten abgerufenen Profilseite.
+- FOMO-Interview und Token-Watch-Clip aus dem Quellenverzeichnis.
+- Weitere Videos oder externe Clips, die auf dem Link-Hub verlinkt sind, aber noch nicht einzeln inventarisiert wurden.
 
-## Quellen und Dateien
+## Dokumentationsstandard
 
-| Video | URL | Geplanter Zielpfad | Status |
-|---|---|---|---|
-| Hauptkurs (14 Kapitel) | https://youtu.be/8cmwK4Yz0bc | `main-course/` | Untertitelverfügbarkeit durch Creator bestätigt; Volltext noch nicht extrahiert |
-| Fomo-Interview | https://www.youtube.com/watch?v=MZVPulC1Zhs | `interviews/` | Zeitmarken bekannt; Volltext noch nicht extrahiert |
-| Token-Watch-Clip | https://www.youtube.com/watch?v=LhWuGCWEA1g | `shorts/` | Nur öffentliches Such-Snippet bekannt; Volltext noch nicht extrahiert |
-
-## Inhaltliche Dokumentation
-
-Für die Wissensdatenbank werden keine langen wortgetreuen Transkripte fremder Videos reproduziert. Stattdessen werden vollständige, eigenständig formulierte Inhaltsnotizen mit Zeitmarken erstellt. Diese sollen die Aussagen inhaltlich abdecken, aber klar zwischen Creator-Aussagen, redaktioneller Einordnung und unabhängig verifizierten Tatsachen unterscheiden.
-
-Jede Mitschrift enthält:
-
+Jede Videonotiz sollte enthalten:
 1. Titel, URL, Kanal, Datum und Laufzeit.
 2. Zeitmarken und Themenabschnitte.
-3. Detaillierte Inhaltsnotizen zu allen behandelten Punkten.
-4. Fachbegriffe und Definitionen.
-5. Zahlen und Beispiele mit Kontext.
-6. Genannte Tools, Plattformen und Einstellungen.
-7. Strategien, Entscheidungskriterien und Schrittfolgen.
-8. Warnungen, Fehlerbilder, Gegenbeispiele und Risiken.
-9. Unklare Stellen und offene Fragen.
-10. Quellen und Hinweise auf mögliche Interessenkonflikte.
+3. Detaillierte, aber eigenständig formulierte Inhaltsnotizen.
+4. Fachbegriffe, Zahlen, Beispiele, Werkzeuge und Arbeitsabläufe.
+5. Trennung von Creator-Aussage, überprüftem Fakt und redaktioneller Einordnung.
+6. Interessenkonflikte wie Referral-Links, Affiliate-Hinweise und eigene Community-Angebote.
+7. Unklare oder nicht verifizierte Aussagen ausdrücklich markieren.

@@ -8,19 +8,21 @@ Creator-spezifische Quellen bleiben von allgemeinen redaktionellen Referenzen ge
 
 | Ordner / Datei | Inhalt |
 |---|---|
-| [`spyzer/`](spyzer/) | Eigener Quellenbereich zu Spyzer: Kurs, Videos, Mitschriften, Quellen- und Abdeckungsstatus |
-| [`spyzer/transcripts/`](spyzer/transcripts/) | Status und Eingangspunkt für Video-Transkripte / Untertitel |
-| [`reference/GLOSSARY.md`](reference/GLOSSARY.md) | Allgemeines Glossar |
-| [`reference/SAFETY_CHECKLIST.md`](reference/SAFETY_CHECKLIST.md) | Allgemeine Sicherheits- und Due-Diligence-Checkliste |
-| [`templates/COIN_RESEARCH.md`](templates/COIN_RESEARCH.md) | Vorlage für Coin-Recherche |
-| [`templates/TRADE_JOURNAL.md`](templates/TRADE_JOURNAL.md) | Trading-Journal-Vorlage |
-| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Regeln für neue Quellen |
+| [spyzer/](spyzer/) | Eigener Quellenbereich zu Spyzer: Hauptkurs, Short-Videos, TikToks, Mitschriften und Abdeckungsstatus |
+| [spyzer/course/](spyzer/course/) | 14 Kurskapitel und transkriptgestützte Inhaltsnotiz |
+| [spyzer/videos/](spyzer/videos/) | 13 YouTube-Shorts und sechs TikTok-Analysen sowie weitere Videoquellen |
+| [spyzer/transcripts/](spyzer/transcripts/) | Transkript-/Caption-Status und Dokumentationsstandard |
+| [reference/GLOSSARY.md](reference/GLOSSARY.md) | Allgemeines Glossar |
+| [reference/SAFETY_CHECKLIST.md](reference/SAFETY_CHECKLIST.md) | Allgemeine Sicherheits- und Due-Diligence-Checkliste |
+| [templates/COIN_RESEARCH.md](templates/COIN_RESEARCH.md) | Vorlage für Coin-Recherche |
+| [templates/TRADE_JOURNAL.md](templates/TRADE_JOURNAL.md) | Trading-Journal-Vorlage |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Regeln für neue Quellen |
 
-## Wichtiger Transkriptstatus
+## Videoerfassung
 
-Die vorhandenen Kapiteldateien sind **redaktionelle Zusammenfassungen aus öffentlich verfügbaren Kursbeschreibungen**, keine vollständigen Transkripte des gesprochenen Videos. Spyzer bestätigte am 10. November 2026 manuell übersetzte Untertitel für das YouTube-Hauptvideo, darunter Deutsch. Der direkte Caption-Endpunkt ist in der Web-Abrufumgebung blockiert; ein Transkriptionsdienst mit YouTube-Link-Unterstützung ist als nächster Weg identifiziert. Daher wird kein vollständiger Wortlaut behauptet.
+Am 3. Dezember 2026 wurden über vidIQ das Caption-Transkript des 3:35:21 langen Hauptkurses, die Untertitel der 13 neuesten YouTube-Shorts und szenenbasierte Analysen der sechs neuesten TikToks erfasst. Fünf ältere Shorts sowie ältere TikToks und zwei weitere verlinkte Videos sind noch offen. Einzelheiten und Video-URLs stehen in [spyzer/SOURCES.md](spyzer/SOURCES.md).
 
-Für echte, vollständige inhaltliche Mitschriften werden die Videodateien oder exportierte Untertitel (SRT/VTT/TXT) benötigt. Siehe [`spyzer/transcripts/README.md`](spyzer/transcripts/README.md).
+Die Repository-Dateien sind eigenständig formulierte Wissensnotizen, keine vollständigen wortgetreuen Transkripte fremder Videos.
 
 ## Quellenprinzip
 

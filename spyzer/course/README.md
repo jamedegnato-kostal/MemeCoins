@@ -1,13 +1,14 @@
 # Spyzer-Kurs: How to Trade Memecoins
 
-Dieser Ordner enthält die 14 thematischen Kapitelzusammenfassungen des kostenlosen Spyzer-Kurses. Titel und Zeitmarken folgen der öffentlich sichtbaren Kursübersicht.
+Dieser Ordner enthält 14 thematische Kapitelnotizen zum kostenlosen Spyzer-Kurs. Titel und Zeitmarken folgen der öffentlich sichtbaren Kursübersicht.
 
 - [Kapitelübersicht](../README.md#hauptkurs)
+- [Transkriptgestützte Video-Inhaltsnotiz](VIDEO-BASED-EXTRACTION.md)
 - [Quellenverzeichnis](../SOURCES.md)
-- [Transkriptstatus und benötigtes Material](../transcripts/README.md)
+- [Transkript- und Caption-Status](../transcripts/README.md)
 
 ## Status
 
-Die bestehenden Markdown-Dateien sind **keine Volltranskripte** und keine zeilenweise Extraktion des gesprochenen Wortes. Sie beruhen auf öffentlich lesbaren Kapitelüberschriften, Inhaltsbeschreibungen und ergänzenden Quellen. Spyzer bestätigte am 10. November 2026 manuell übersetzte Untertitel für das Hauptvideo, auch auf Deutsch. Der direkte Caption-Endpunkt ist von der aktuellen Web-Abrufumgebung blockiert; daher werden keine fehlenden Passagen erfunden. Ein YouTube-fähiger Transkriptionsdienst ist als nächster Abrufweg identifiziert.
+Die Caption-Spur des 3:35:21 langen Hauptvideos wurde am 3. Dezember 2026 erfolgreich über vidIQ abgerufen. Eine eigenständig formulierte Inhaltsnotiz dokumentiert zentrale Aussagen, Risiken, Tools und den abschließenden Prozess. Es wird kein vollständiges wortgetreues Transkript gespiegelt.
 
-Sobald Untertitel (SRT/VTT/TXT) oder die Videodatei vorliegen, können pro Kapitel zeitcodierte, eigenständig formulierte Mitschriften mit Fachbegriffen, Beispielen, Zahlen, Werkzeugen und Schrittfolgen erstellt werden.
+Die 14 Kapiteldokumente bleiben thematische Notizen. Sie unterscheiden sich in der Detailtiefe und sind keine lückenlose Zeile-für-Zeile-Wiedergabe. Fehlende Details werden nicht aus Vermutungen ergänzt.
