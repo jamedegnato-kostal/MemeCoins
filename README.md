@@ -18,7 +18,7 @@ Creator-spezifische Quellen bleiben von allgemeinen redaktionellen Referenzen ge
 
 ## Wichtiger Transkriptstatus
 
-Die vorhandenen Kapiteldateien sind **redaktionelle Zusammenfassungen aus öffentlich verfügbaren Kursbeschreibungen**, keine vollständigen Transkripte des gesprochenen Videos. Die Videowiedergabe und die Untertitel des 3:35-Stunden-Kurses waren über die verfügbaren öffentlichen Abrufwege nicht zugänglich. Daher wird kein vollständiger Wortlaut behauptet.
+Die vorhandenen Kapiteldateien sind **redaktionelle Zusammenfassungen aus öffentlich verfügbaren Kursbeschreibungen**, keine vollständigen Transkripte des gesprochenen Videos. Spyzer bestätigte am 10. November 2026 manuell übersetzte Untertitel für das YouTube-Hauptvideo, darunter Deutsch. Der direkte Caption-Endpunkt ist in der Web-Abrufumgebung blockiert; ein Transkriptionsdienst mit YouTube-Link-Unterstützung ist als nächster Weg identifiziert. Daher wird kein vollständiger Wortlaut behauptet.
 
 Für echte, vollständige inhaltliche Mitschriften werden die Videodateien oder exportierte Untertitel (SRT/VTT/TXT) benötigt. Siehe [`spyzer/transcripts/README.md`](spyzer/transcripts/README.md).
 
