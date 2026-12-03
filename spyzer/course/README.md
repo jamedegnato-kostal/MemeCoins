@@ -1,8 +1,13 @@
 # Spyzer-Kurs: How to Trade Memecoins
 
-Hier liegen die 14 Kapitelzusammenfassungen des kostenlosen Spyzer-Kurses. Die Reihenfolge und die Zeitmarken folgen der öffentlich gelisteten Kursübersicht.
+Dieser Ordner enthält die 14 thematischen Kapitelzusammenfassungen des kostenlosen Spyzer-Kurses. Titel und Zeitmarken folgen der öffentlich sichtbaren Kursübersicht.
 
-- [Zur Kapitelübersicht und den Zeitmarken](../README.md#offizieller-kurs)
-- [Zum Quellenverzeichnis](../SOURCES.md)
+- [Kapitelübersicht](../README.md#hauptkurs)
+- [Quellenverzeichnis](../SOURCES.md)
+- [Transkriptstatus und benötigtes Material](../../transcripts/README.md)
 
-**Abdeckungsgrenze:** Die Texte sind redaktionelle Zusammenfassungen der zugänglichen Informationen. Sie ersetzen weder das Originalvideo noch stellen sie vollständige Transkripte dar.
+## Status
+
+Die bestehenden Markdown-Dateien sind **keine Volltranskripte** und keine zeilenweise Extraktion des gesprochenen Wortes. Sie beruhen auf öffentlich lesbaren Kapitelüberschriften, Inhaltsbeschreibungen und ergänzenden Quellen. Da die Videowiedergabe und Untertitel über den verfügbaren öffentlichen Zugriff nicht abrufbar waren, werden keine fehlenden Passagen erfunden.
+
+Sobald Untertitel (SRT/VTT/TXT) oder die Videodatei vorliegen, können pro Kapitel zeitcodierte, eigenständig formulierte Mitschriften mit Fachbegriffen, Beispielen, Zahlen, Werkzeugen und Schrittfolgen erstellt werden.
