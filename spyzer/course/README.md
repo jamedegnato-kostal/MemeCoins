@@ -4,7 +4,7 @@ Dieser Ordner enthält die 14 thematischen Kapitelzusammenfassungen des kostenlo
 
 - [Kapitelübersicht](../README.md#hauptkurs)
 - [Quellenverzeichnis](../SOURCES.md)
-- [Transkriptstatus und benötigtes Material](../../transcripts/README.md)
+- [Transkriptstatus und benötigtes Material](../transcripts/README.md)
 
 ## Status
 
