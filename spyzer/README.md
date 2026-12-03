@@ -8,7 +8,7 @@ Dieser Ordner bündelt Inhalte und Quellen, die Spyzer bzw. seinem Creator-Auftr
 |---|---|
 | [`course/chapters/`](course/chapters/) | 14 redaktionelle Kapitelzusammenfassungen zum kostenlosen Kurs |
 | [`videos/`](videos/) | Ergänzende öffentlich auffindbare Videos |
-| [`transcripts/`](transcripts/) | Transkriptstatus und Vorbereitung der eigentlichen Video-Mitschriften |
+| [`transcripts/`](transcripts/) | Bestätigte YouTube-Untertitelverfügbarkeit und Status der ausführlichen Video-Mitschriften |
 | [`SOURCES.md`](SOURCES.md) | Quellen, URLs und Zugriffsbeschränkungen |
 
 ## Hauptkurs
@@ -38,7 +38,7 @@ Dieser Ordner bündelt Inhalte und Quellen, die Spyzer bzw. seinem Creator-Auftr
 
 Die Dateien in `course/chapters/` sind Themen- und Kapitelzusammenfassungen aus den öffentlich gelisteten Kursbeschreibungen. Sie bilden **nicht** den vollständigen gesprochenen Inhalt ab. YouTube stellte bei der Recherche keine lesbare Videowiedergabe bzw. kein zugängliches Transkript bereit; die verlinkte PDF-Fassung ließ sich über den öffentlichen Drive-Link ebenfalls nicht auslesen.
 
-Die vollständigen fachlichen Mitschriften werden erst ergänzt, sobald Video-/Audio-Dateien oder Untertitel verfügbar sind. Der Status je Quelle steht in [`transcripts/README.md`](transcripts/README.md) und [`SOURCES.md`](SOURCES.md).
+Spyzer bestätigte am 10. November 2026 manuell übersetzte YouTube-Untertitel, darunter Deutsch. Ein Transkriptionsdienst, der öffentliche YouTube-Links verarbeitet, wurde als Abrufweg identifiziert. Die vollständigen fachlichen Mitschriften werden nach erfolgreichem Zugriff auf diese Caption-Spuren ergänzt. Der Status je Quelle steht in [`transcripts/README.md`](transcripts/README.md) und [`SOURCES.md`](SOURCES.md).
 
 ## Rechte und Einordnung
 
