@@ -24,6 +24,8 @@ Es ist kein offizielles Spyzer-Handbuch und keine Empfehlung, seine Trades nachz
 | [14-geld-steuern-und-leben.md](14-geld-steuern-und-leben.md) | Umgang mit Gewinnen, persönlichen Zielen, Zeit und Steuern |
 | [15-fallbeispiele-und-creator-claims.md](15-fallbeispiele-und-creator-claims.md) | AudaCity/GTA-6, Marktrotation, Peanut, Conviction und weitere Erzählungen |
 | [16-offene-punkte-und-beleglage.md](16-offene-punkte-und-beleglage.md) | Was noch nicht belastbar rekonstruiert ist und welche Quellen fehlen |
+| [17-video-und-kapitel-index.md](17-video-und-kapitel-index.md) | Index aller Kapitel, Shorts, TikToks und Interviews |
+| [18-tiktok-szenen-und-aussagen.md](18-tiktok-szenen-und-aussagen.md) | Detaillierte Szenen-für-Szenen-Aufbereitung der sechs TikToks |
 
 ## Belegsystem
 
